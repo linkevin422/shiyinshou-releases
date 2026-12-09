@@ -19,3 +19,7 @@ This repository distributes installers, signed update metadata and licensing doc
 The application source repository remains private; its Git history is not included here.
 
 No signing private keys, credentials, user profiles, backup files or test installers belong in this repository.
+
+## Update download limitation
+
+The existing updater has a 180-second request timeout. Slow connections may time out during a full installer update download. If that happens, use the direct Windows installer download above. The v1.0.0 installer has not been rebuilt or modified.
